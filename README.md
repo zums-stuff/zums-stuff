@@ -25,14 +25,14 @@ Enthusiast on software development and learning software architecture and admini
 ## 🏢 My Organizations (Clickable)
 
 <div align="center">
-<a href="https://github.com/Zum-s-Competitive-Programming"><img src="./assets/cards/cp.png" width="20%" /></a>
-<a href="https://github.com/Zum-s-Hackatons-and-Web3"><img src="./assets/cards/hacksweb3.png" width="20%" /></a>
-<a href="https://github.com/Zum-s-Profile-and-Environment"><img src="./assets/cards/profenv.png" width="20%" /></a>
+<a href="https://github.com/Zum-s-Competitive-Programming"><img src="./assets/cards/cp.png" width="25%" /></a>
+<a href="https://github.com/Zum-s-Hackatons-and-Web3"><img src="./assets/cards/hacksweb3.png" width="25%" /></a>
+<a href="https://github.com/Zum-s-Profile-and-Environment"><img src="./assets/cards/profenv.png" width="25%" /></a>
 </div>
 
 <div align="center">
-<a href="https://github.com/Zum-s-Academic-Products"><img src="./assets/cards/academic.png" width="20%" /></a>
-<a href="https://github.com/Zum-s-Software-Development"><img src="./assets/cards/swe.png" width="20%" /></a>
+<a href="https://github.com/Zum-s-Academic-Products"><img src="./assets/cards/academic.png" width="25%" /></a>
+<a href="https://github.com/Zum-s-Software-Development"><img src="./assets/cards/swe.png" width="25%" /></a>
 </div>
 
 > [!CAUTION]

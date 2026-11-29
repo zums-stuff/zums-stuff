@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./assets/Shop.gif" width="40%" />
+<img src="./assets/Shop.gif" width="50%" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Tiny5&duration=2000&pause=&color=F7F7F7&vCenter=true&multiline=true&repeat=false&width=435&height=61&lines=*+The+sunset...;*+It's+breathtaking%2C+isn't+it%3F" alt="Typing SVG" /></a>
 
@@ -63,9 +63,6 @@ Enthusiast on software development and learning software architecture and admini
 ```
 
 ## 📊 Statistics
-
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=zums-stuff&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=zums-stuff&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=dark_github)
-
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=zums-stuff&hide_title=true&langs_count=4&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=zums-stuff&hide_title=true&langs_count=4&theme=dark_github)
-
-
+<div align="center">
+<a><img src="https://github-stats-extended.vercel.app/api?username=zums-stuff&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=zums-stuff&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=dark_github" height="200"/></a> <a><img src="https://github-stats-extended.vercel.app/api/top-langs?username=zums-stuff&hide_title=true&langs_count=4&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=zums-stuff&hide_title=true&langs_count=4&theme=dark_github" height="170"/></a>
+</div>

@@ -14,13 +14,13 @@ I currently have **multiple participations in ICPC GPMX**, and i keep practicing
 
 Enthusiast on software development and learning software architecture and administration, with the objective of creating **quality software projects** 💡.
 
-```bash
-> help --contact
-> instagram:  @zum.cpp
-> linkedin:   zum-hernandez
-> github:     zums-stuff
-> mailto:     jafet.hernandez.ed@gmail.com
-```
+<div align="center">
+<h3>☎ Contact me</h3>
+  
+<a href="https://instagram.com/zums-stuff/"><img src="https://skillicons.dev/icons?i=instagram"/></a> &nbsp;<a href="https://www.linkedin.com/in/zum-hernandez/"><img src="https://skillicons.dev/icons?i=linkedin"/></a> &nbsp;<a href="https://github.com/zums-stuff"><img src="https://skillicons.dev/icons?i=github"/></a> &nbsp;<a href="mailto:jafet.hernandez.ed@gmail.com"><img src="https://skillicons.dev/icons?i=gmail"/></a>
+</div>
+
+***
 
 ## 🏢 My Organizations (Clickable)
 
